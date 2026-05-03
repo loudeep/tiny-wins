@@ -1,0 +1,9 @@
+.DS_Store
+build/
+DerivedData/
+*.xcuserdata/
+*.xcuserstate
+*.zip
+
+# Local Xcode build output used by the helper scripts.
+/tmp/
